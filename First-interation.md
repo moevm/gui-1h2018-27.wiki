@@ -6,7 +6,7 @@
 
 ![screenshot of sample](https://github.com/moevm/gui-1h2018-27/blob/master/%D0%BC%D0%B5%D0%BD%D1%8E.PNG)
 <br>
-![screenshot of sample](https://github.com/moevm/gui-1h2018-27/blob/master/integral.PNG)
+![screenshot of sample](https://github.com/moevm/gui-1h2018-27/blob/master/integral1.PNG)
 ### Сценарии использования
 После открытия приложения, пользователю дается выбор: кнопки "Определенный интеграл" и "Доступно после обновления" (будет разблокирована через итерацию). Также на окне можно увидеть менюбар, в котором есть два активных поля "Справка" и "Закрыть". По нажатию на кнопку "Справка", пользователю будет выведено сообщение о том, что справка будет доступна после обновления. По нажатию кнопки "Закрыть", приложение выключается.
 ![screenshot of sample](https://github.com/moevm/gui-1h2018-27/blob/master/file.png)
